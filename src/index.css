@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #090612;
+    background-image:
+      radial-gradient(circle at 12% 10%, rgba(168, 85, 247, 0.16), transparent 36%),
+      radial-gradient(circle at 88% 18%, rgba(217, 70, 239, 0.13), transparent 34%),
+      radial-gradient(circle at 50% 95%, rgba(124, 58, 237, 0.12), transparent 40%);
+    min-height: 100vh;
+  }
+}
+
+/* Subtle custom scrollbars for circuit & code blocks */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(18, 13, 33, 0.7);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(168, 85, 247, 0.4);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(217, 70, 239, 0.65);
+}
+
+.glass-panel {
+  background: linear-gradient(180deg, rgba(24, 17, 45, 0.88) 0%, rgba(16, 11, 31, 0.9) 100%);
+  border: 1px solid rgba(168, 85, 247, 0.22);
+  box-shadow: 0 12px 36px -14px rgba(0, 0, 0, 0.75), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(12px);
+}
